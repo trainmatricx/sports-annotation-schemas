@@ -1,0 +1,6 @@
+# TEMPLATE: example rows are synthetic and show the format only; delete them before use. frame_start/frame_end give where the error occurs, from first to last affected frame. Guide: https://trainmatricx.com/blog/sports-annotation-audit-checklist-independent-quality-review
+error_id,file,frame_start,frame_end,object_or_event_id,error_type,severity,spec_rule,flagged_by,confirmed_by_second_reviewer,found_value,expected_value,note
+1,match_014_cam1.json,18240,18281,track_7,identity,critical,R3.2 identity kept through occlusion,reviewer_a,yes,track_7 on #4 (away),track_7 on #11 (away),Swap after two players cross; persists 42 frames (18240 to 18281 inclusive)
+2,match_014_cam1.json,20512,20519,event_388,timing,major,E1.4 shot timestamp at ball strike,reviewer_a,yes,frame 20519,frame 20512,Stamped at ball landing instead of strike (+7 frames)
+3,match_022_cam1.json,9033,9033,event_141,class,major,E2.1 blocked shot vs pass,reviewer_b,yes,pass,blocked_shot,
+4,match_022_cam1.json,11400,11460,-,missing,minor,R1.1 every visible outfield player boxed,reviewer_b,no,-,box on far-side full-back,Rejected by second reviewer: player outside agreed visibility rule

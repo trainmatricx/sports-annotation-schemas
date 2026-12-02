@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these files, please credit them as below."
+title: "Sports annotation schemas and templates"
+type: dataset
+authors:
+  - name: "Train Matricx"
+    website: "https://trainmatricx.com"
+license: CC-BY-4.0
+url: "https://trainmatricx.com"
+keywords:
+  - sports analytics
+  - computer vision
+  - data annotation
+  - football event data
+  - basketball
+  - ice hockey
+  - tennis

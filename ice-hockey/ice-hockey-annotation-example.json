@@ -1,0 +1,80 @@
+{
+  "_note": "EXAMPLE STRUCTURE ONLY. Synthetic labels written to show the output format; not taken from a real game.",
+  "video": {
+    "video_id": "example-hk-0001",
+    "fps": 30,
+    "rink_template": "nhl_200x85_ft",
+    "spec_version": "tm-hockey-1.0"
+  },
+  "shifts": [
+    {
+      "track_id": 22,
+      "team": "home",
+      "jersey": "22",
+      "off_frame": 2410
+    },
+    {
+      "track_id": 9,
+      "team": "home",
+      "jersey": "9",
+      "on_frame": 2414
+    }
+  ],
+  "puck": [
+    {
+      "frame": 2501,
+      "xy_px": [
+        1312,
+        604
+      ],
+      "visible": true
+    },
+    {
+      "frame": 2502,
+      "xy_px": null,
+      "visible": false,
+      "occluded_by": "board battle"
+    },
+    {
+      "frame": 2540,
+      "xy_px": [
+        1388,
+        571
+      ],
+      "visible": true,
+      "event": "deflection",
+      "off": "boards"
+    }
+  ],
+  "events": [
+    {
+      "event_id": 118,
+      "frame": 2566,
+      "period": 2,
+      "type": "shot",
+      "shot_type": "wrist",
+      "result": "on_target",
+      "shooter_track_id": 12,
+      "rink_xy_ft": [
+        172.0,
+        40.5
+      ]
+    },
+    {
+      "event_id": 119,
+      "frame": 2602,
+      "type": "zone_entry",
+      "entry": "controlled",
+      "lane": "left",
+      "player_track_id": 7
+    },
+    {
+      "event_id": 120,
+      "frame": 2730,
+      "type": "faceoff",
+      "dot": "home_right_defensive",
+      "winner_track_id": 12,
+      "loser_track_id": 31
+    }
+  ]
+}

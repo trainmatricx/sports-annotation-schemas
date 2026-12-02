@@ -1,0 +1,8 @@
+# EXAMPLE STRUCTURE ONLY: synthetic points, not a real match
+point_id,set,game,server,serve,serve_direction,serve_result,return_depth,rally_length,winner_player,ending,ending_shot,ending_direction,video_start_s,video_end_s
+45,2,5,A,1st,wide,in,deep,7,B,unforced_error,backhand,cross,2214.4,2229.8
+46,2,5,A,2nd,body,in,short,3,A,winner,forehand,inside_out,2251.0,2258.6
+47,2,5,A,1st,T,in,deep,5,A,winner,forehand,down_the_line,2280.2,2291.4
+48,2,5,A,1st,T,ace,,1,A,ace,serve,T,2312.6,2315.0
+49,2,5,A,1st,wide,fault,,0,,,,,2333.1,2334.2
+49,2,5,A,2nd,body,in,deep,9,B,forced_error,forehand,cross,2340.5,2361.9

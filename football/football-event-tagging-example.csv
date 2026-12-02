@@ -1,0 +1,8 @@
+"# EXAMPLE STRUCTURE ONLY: synthetic events, not a real match"
+event_id,timestamp,period,team,player_jersey,event_group,sub_event,outcome,start_x,start_y,end_x,end_y
+1,00:12:04.20,1,home,8,Passes,Short pass,complete,-6.4,3.1,8.2,-4.0
+2,00:12:06.04,1,home,10,Reception,Open play,controlled,8.2,-4.0,,
+3,00:12:08.12,1,home,10,Duel / Attacking Action,Dribble,won,19.5,-6.8,,
+4,00:12:09.00,1,home,10,Free Kick / Shot,Shot,on_target,36.0,-3.2,52.5,-1.1
+5,00:12:09.16,1,away,1,Goalkeeper Actions,Save,parried,51.6,-1.0,,
+6,00:12:11.08,1,home,,Corners,Corner awarded,awarded,52.5,-34.0,,

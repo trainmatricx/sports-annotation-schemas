@@ -1,0 +1,157 @@
+{
+  "_note": "EXAMPLE STRUCTURE ONLY. Synthetic events written to show the output format; not taken from a real match.",
+  "match": {
+    "match_id": "example-0001",
+    "competition": "example",
+    "home_team": "Blue",
+    "away_team": "White",
+    "period": 1,
+    "coordinate_system": {
+      "name": "pitch_105x68_m",
+      "origin": "centre mark",
+      "x_axis": "toward home team's attacking goal",
+      "units": "metres"
+    },
+    "schema_version": "tm-football-1.0",
+    "package": "Full Events"
+  },
+  "events": [
+    {
+      "event_id": 1,
+      "timestamp": "00:12:04.20",
+      "period": 1,
+      "team": "home",
+      "player_jersey": 8,
+      "event_group": "Passes",
+      "sub_event": "Short pass",
+      "outcome": "complete",
+      "start": {
+        "x": -6.4,
+        "y": 3.1
+      },
+      "end": {
+        "x": 8.2,
+        "y": -4.0
+      },
+      "qualifiers": {
+        "pressure": false,
+        "body_part": "right_foot"
+      },
+      "qa": {
+        "reviewed": true,
+        "audited": true
+      }
+    },
+    {
+      "event_id": 2,
+      "timestamp": "00:12:06.04",
+      "period": 1,
+      "team": "home",
+      "player_jersey": 10,
+      "event_group": "Reception",
+      "sub_event": "Open play",
+      "outcome": "controlled",
+      "start": {
+        "x": 8.2,
+        "y": -4.0
+      },
+      "qualifiers": {
+        "pressure": true,
+        "body_part": "left_foot"
+      },
+      "qa": {
+        "reviewed": true,
+        "audited": true
+      }
+    },
+    {
+      "event_id": 3,
+      "timestamp": "00:12:08.12",
+      "period": 1,
+      "team": "home",
+      "player_jersey": 10,
+      "event_group": "Duel / Attacking Action",
+      "sub_event": "Dribble",
+      "outcome": "won",
+      "start": {
+        "x": 19.5,
+        "y": -6.8
+      },
+      "qualifiers": {
+        "opponent_jersey": 4
+      },
+      "qa": {
+        "reviewed": true,
+        "audited": true
+      }
+    },
+    {
+      "event_id": 4,
+      "timestamp": "00:12:09.00",
+      "period": 1,
+      "team": "home",
+      "player_jersey": 10,
+      "event_group": "Free Kick / Shot",
+      "sub_event": "Shot",
+      "outcome": "on_target",
+      "start": {
+        "x": 36.0,
+        "y": -3.2
+      },
+      "end": {
+        "x": 52.5,
+        "y": -1.1
+      },
+      "qualifiers": {
+        "body_part": "right_foot",
+        "pressure": true
+      },
+      "qa": {
+        "reviewed": true,
+        "audited": true
+      }
+    },
+    {
+      "event_id": 5,
+      "timestamp": "00:12:09.16",
+      "period": 1,
+      "team": "away",
+      "player_jersey": 1,
+      "event_group": "Goalkeeper Actions",
+      "sub_event": "Save",
+      "outcome": "parried",
+      "start": {
+        "x": 51.6,
+        "y": -1.0
+      },
+      "qualifiers": {
+        "technique": "diving"
+      },
+      "qa": {
+        "reviewed": true,
+        "audited": true
+      }
+    },
+    {
+      "event_id": 6,
+      "timestamp": "00:12:11.08",
+      "period": 1,
+      "team": "home",
+      "player_jersey": null,
+      "event_group": "Corners",
+      "sub_event": "Corner awarded",
+      "outcome": "awarded",
+      "start": {
+        "x": 52.5,
+        "y": -34.0
+      },
+      "qualifiers": {
+        "side": "left"
+      },
+      "qa": {
+        "reviewed": true,
+        "audited": true
+      }
+    }
+  ]
+}
